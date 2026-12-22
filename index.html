@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bosoo: learn Mongolian calligraphy</title>
+  <meta name="description" content="A beginner course in Mongolian calligraphy: six strokes, one word, and a practice pad that works offline.">
+  <meta name="theme-color" content="#101D47">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/favicon-48.png" sizes="48x48">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the lesson</a>
+
+  <nav class="navbar navbar-expand-lg sticky-top on-dark" data-bs-theme="dark" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="icons/icon-192.png" alt="">Bosoo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="getting-started.html">Getting started</a></li>
+          <li class="nav-item"><a class="nav-link" href="tutorial.html">Tutorial</a></li>
+          <li class="nav-item"><a class="nav-link" href="practice.html">Practice</a></li>
+          <li class="nav-item"><a class="nav-link" href="tips.html">Tips and resources</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero on-dark">
+    <div class="container">
+      <div class="row align-items-center gy-5 gx-4">
+        <div class="col-lg-7">
+          <h1>Learn to write Mongolian calligraphy</h1>
+          <p class="my-4">Six strokes, one vertical line, and your first word: nara, the sun. No Mongolian needed.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn btn-gold" href="tutorial.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3l7 7-7.5 5.5-5-5z"/><path d="M8.500 10.500c-4 .5-3 5-6 8.500 4 1.500 10 1 11-3.500"/></svg>Start the tutorial</a>
+            <button type="button" class="btn btn-line" data-audio="audio/home.mp3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l6 5V4L8 9z"/><path d="M17.5 8.5a5 5 0 010 7M20 5.5a9 9 0 010 13"/></svg><span class="label">Listen to the introduction</span></button>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="leaf"><canvas id="hero-word" width="440" height="740" role="img" aria-label="The word nara, sun, written in gold with a brush"></canvas></div>
+          <div class="text-center mt-3"><button type="button" class="btn btn-line" id="hero-again"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 108-8c-3 0-5 1-7 3.5"/><path d="M4 3v5h5"/></svg>Write it again</button></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container spine">
+    <section>
+      <h2>What you will learn</h2>
+      <ul class="lead-list">
+        <li>Set up a brush, ink and paper, or start with the brush pen you already own.</li>
+        <li>Control thick and thin lines with pressure.</li>
+        <li>Write the six main strokes: head, tooth, stem, stomach, bow and tail.</li>
+        <li>Join them into a real word, and see which part is which letter.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How the script moves</h2>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7"><figure><div class="plate"><img src="images/direction.webp" width="1200" height="820" alt="A page with three vertical columns of Mongolian script. A long arrow points down, and short arrows lead from column 1 to 2 to 3." loading="lazy"></div></figure></div>
+        <div class="col-lg-5">
+          <p>Write each word from top to bottom. When a column is full, start the next one to its right.</p>
+          <p>Letters inside a word join along a single line, the stem. A letter can change shape depending on whether it opens the word, sits in the middle or ends it.</p>
+          <p>That is why this course teaches strokes before letters. Once your hand knows the parts, the letters are combinations of them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>An 800-year-old hand</h2>
+      <p>The script goes back to the early 1200s, when the Uyghur scribe Tata-tonga adapted his own alphabet for Mongolian. Scribes wrote mainly with reed pens until the brush took over in the 18th century.</p>
+      <p>In 2013 UNESCO listed Mongolian calligraphy as heritage in need of urgent safeguarding, because so few young people were learning it. Every beginner helps.</p>
+    </section>
+
+    <section>
+      <h2>Follow the course</h2>
+      <ol class="path">
+        <li><a href="getting-started.html"><strong>Getting started</strong><span>Lay out your tools and test your brush. About 10 minutes.</span></a></li>
+        <li><a href="tutorial.html"><strong>Tutorial</strong><span>Watch the video, learn six strokes, write nara. About 30 minutes.</span></a></li>
+        <li><a href="practice.html"><strong>Practice</strong><span>Trace on screen, take the quiz and pick your next word.</span></a></li>
+        <li><a href="tips.html"><strong>Tips and resources</strong><span>Fix common mistakes and find out where to go next.</span></a></li>
+      </ol>
+      <p class="mt-4"><button type="button" class="btn btn-ink" data-install hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 7v7M9 11.500l3 3 3-3"/></svg>Install Bosoo on this device</button></p>
+    </section>
+  </main>
+
+  <footer class="site-foot on-dark">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <p>Bosoo (Босоо) means “upright”, the way Mongolian script stands on the page.</p>
+      <p id="offline-status" role="status"></p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/brush.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

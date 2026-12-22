@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice Mongolian calligraphy | Bosoo</title>
+  <meta name="description" content="Trace strokes and words on screen, take a short quiz and explore words to write.">
+  <meta name="theme-color" content="#101D47">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/favicon-48.png" sizes="48x48">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the lesson</a>
+
+  <nav class="navbar navbar-expand-lg sticky-top on-dark" data-bs-theme="dark" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="icons/icon-192.png" alt="">Bosoo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="getting-started.html">Getting started</a></li>
+          <li class="nav-item"><a class="nav-link" href="tutorial.html">Tutorial</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="practice.html">Practice</a></li>
+          <li class="nav-item"><a class="nav-link" href="tips.html">Tips and resources</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-top on-dark">
+    <div class="container d-flex justify-content-between align-items-center gap-4">
+      <div><h1>Practice</h1><p>Trace on the screen, test what you remember, then choose your next word.</p></div>
+      <div class="page-word"><span class="mn" lang="mn-Mong">ᠮᠣᠷᠢ</span><small>mori, horse</small></div>
+    </div>
+  </header>
+
+  <main id="main" class="container spine">
+    <section id="trace">
+      <h2>Trace with your finger</h2>
+      <fieldset class="targets"><legend>Choose a shape</legend>
+          <button type="button" class="btn btn-line" data-target="stem" aria-pressed="false">Stem</button>
+          <button type="button" class="btn btn-line" data-target="tooth" aria-pressed="false">Tooth</button>
+          <button type="button" class="btn btn-line" data-target="head" aria-pressed="false">Head</button>
+          <button type="button" class="btn btn-line" data-target="stomach" aria-pressed="false">Stomach</button>
+          <button type="button" class="btn btn-line" data-target="bow" aria-pressed="false">Bow</button>
+          <button type="button" class="btn btn-line" data-target="tail" aria-pressed="false">Tail</button>
+          <button type="button" class="btn btn-line" data-target="nara" aria-pressed="false">nara, sun</button>
+          </fieldset>
+      <div class="pad">
+        <canvas id="pad" width="440" height="740" aria-label="Tracing area. Draw with a finger, a pen or a mouse."></canvas>
+        <div>
+          <div class="result" id="pad-result" role="status"></div>
+          <div class="d-flex flex-wrap gap-3">
+            <button type="button" class="btn btn-ink" id="pad-check">Check my stroke</button>
+            <button type="button" class="btn btn-line" id="pad-undo">Undo</button>
+            <button type="button" class="btn btn-line" id="pad-clear">Clear</button>
+          </div>
+          <p class="mt-4">The score compares your ink with the guide. It cannot see posture or rhythm, so treat it as a hint, and do your real practice on paper.</p>
+          <a href="practice-sheet.pdf" download>Download the practice sheet (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Test yourself</h2>
+      <div class="quiz" id="quiz"><p>The quiz needs JavaScript. Turn it on to play.</p></div>
+    </section>
+
+    <section>
+      <h2>Words to write next</h2>
+      <p>Open a word to see its letters, then trace it.</p>
+      <div class="gallery">
+        <button type="button" data-word="mori"><span class="mn" lang="mn-Mong">ᠮᠣᠷᠢ</span><span>mori, horse</span></button>
+        <button type="button" data-word="nom"><span class="mn" lang="mn-Mong">ᠨᠣᠮ</span><span>nom, book</span></button>
+        <button type="button" data-word="eke"><span class="mn" lang="mn-Mong">ᠡᠬᠡ</span><span>eke, mother</span></button>
+        <button type="button" data-word="usu"><span class="mn" lang="mn-Mong">ᠤᠰᠤ</span><span>usu, water</span></button>
+        <button type="button" data-word="alta"><span class="mn" lang="mn-Mong">ᠠᠯᠲᠠ</span><span>alta, gold</span></button>
+        <button type="button" data-word="nara"><span class="mn" lang="mn-Mong">ᠨᠠᠷᠠ</span><span>nara, sun</span></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>A 15-minute routine</h2>
+      <p>Do this three times a week. Your ticks are saved on this device.</p>
+        <ul class="check" data-checklist="routine">
+          <li><label><input class="form-check-input" type="checkbox"><span>3 minutes: thin, medium and bold lines.</span></label></li>
+          <li><label><input class="form-check-input" type="checkbox"><span>5 minutes: two strokes from the tutorial, ten times each.</span></label></li>
+          <li><label><input class="form-check-input" type="checkbox"><span>5 minutes: one word, written slowly.</span></label></li>
+          <li><label><input class="form-check-input" type="checkbox"><span>2 minutes: circle your best stroke and note what made it work.</span></label></li>
+        </ul>
+        <p id="routine-note" class="fw-bold" role="status"></p>
+    </section>
+  </main>
+
+  <div class="modal fade" id="word-modal" tabindex="-1" aria-labelledby="word-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header"><h2 class="modal-title fs-2 mb-0" id="word-title"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body d-flex gap-5 align-items-center">
+          <span class="mn big" lang="mn-Mong" id="word-script"></span>
+          <dl class="mb-0"><dt>Letters</dt><dd id="word-letters"></dd><dt>Modern Cyrillic</dt><dd id="word-cyr" lang="mn"></dd></dl>
+        </div>
+        <div class="modal-footer"><button type="button" class="btn btn-ink" id="word-trace">Trace this word</button></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-foot on-dark">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <p>Bosoo (Босоо) means “upright”, the way Mongolian script stands on the page.</p>
+      <p id="offline-status" role="status"></p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/brush.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/practice.js"></script>
+</body>
+</html>
